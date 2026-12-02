@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting started · SteamLib</title>
+<meta name="description" content="Install the package and unlock the first achievement.">
+<link rel="stylesheet" href="assets/style.css">
+<script>window.SITE_ROOT="";</script>
+<script src="assets/search-index.js"></script>
+<script src="assets/site.js"></script>
+</head>
+<body>
+<header class="topbar">
+	<button class="iconbtn" id="menu" aria-label="Menu">☰</button>
+	<a class="brand" href="index.html"><span class="logo">S</span>SteamLib<small>Steam achievements for Ring</small></a>
+	<span class="spacer"></span>
+	<div class="search">
+		<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="6"/><path d="M14 14l4 4"/></svg>
+		<input id="q" type="search" placeholder="Search the docs  ( / )" autocomplete="off">
+		<div class="results" id="results"></div>
+	</div>
+	<button class="iconbtn" id="theme" aria-label="Theme">☾</button>
+</header>
+<nav class="sidebar">
+<h4>Start</h4>
+<a href="index.html">Overview</a>
+<a href="getting-started.html" class="cur">Getting started</a>
+<a href="samples.html">Samples</a>
+<h4>Reference</h4>
+<a href="api.html">API reference</a>
+</nav>
+<main>
+<article>
+<h1>Getting started</h1><p class="lead">Install the package and unlock the first achievement.</p>
+<h2 id="install">Install<a class="anchor" href="#install">#</a></h2>
+<p>Install the package with <strong>RingPM</strong>, the Ring package manager, in one step:</p>
+<div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>Shell</span><button class="copy" type="button">Copy</button></div><pre><code>ringpm install steamlib from ringpackages</code></pre></div>
+<p>The extension is built for Windows (64-bit): it needs <code>ring_steam.dll</code> and <code>steam_api64.dll</code>.</p>
+<h2 id="quick-start">Quick start<a class="anchor" href="#quick-start">#</a></h2>
+<div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>Ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="k">load</span> <span class="s">"steamlib.ring"</span>
+
+steam_init()
+steam_unlockachievement(<span class="s">"POVC_GAME_1"</span>)
+steam_shutdown()</code></pre></div>
+<p>The name of the achievement (<code>"POVC_GAME_1"</code> here) is the API name that is set for the achievement in the Steamworks settings of your game.</p>
+<h2 id="build-the-extension">Build the extension<a class="anchor" href="#build-the-extension">#</a></h2>
+<p>To build the extension again (needs Visual C/C++), go to <code>ring/extensions/steamlib</code> and run:</p>
+<div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>Shell</span><button class="copy" type="button">Copy</button></div><pre><code>buildvc_x64.bat</code></pre></div>
+<p>The build writes <code>ring/bin/ring_steam.dll</code> and links with <code>steam_api64.lib</code>.</p>
+<div class="pager"><a href="index.html"><small>Previous</small>Overview</a><a class="next" href="samples.html"><small>Next</small>Samples</a></div>
+<footer class="site">SteamLib - Steam for Ring, made with ringdoc.</footer>
+</article>
+<aside class="toc" id="toc"></aside>
+</main>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samples · SteamLib</title>
+<meta name="description" content="The sample program of the package.">
+<link rel="stylesheet" href="assets/style.css">
+<script>window.SITE_ROOT="";</script>
+<script src="assets/search-index.js"></script>
+<script src="assets/site.js"></script>
+</head>
+<body>
+<header class="topbar">
+	<button class="iconbtn" id="menu" aria-label="Menu">☰</button>
+	<a class="brand" href="index.html"><span class="logo">S</span>SteamLib<small>Steam achievements for Ring</small></a>
+	<span class="spacer"></span>
+	<div class="search">
+		<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="6"/><path d="M14 14l4 4"/></svg>
+		<input id="q" type="search" placeholder="Search the docs  ( / )" autocomplete="off">
+		<div class="results" id="results"></div>
+	</div>
+	<button class="iconbtn" id="theme" aria-label="Theme">☾</button>
+</header>
+<nav class="sidebar">
+<h4>Start</h4>
+<a href="index.html">Overview</a>
+<a href="getting-started.html">Getting started</a>
+<a href="samples.html" class="cur">Samples</a>
+<h4>Reference</h4>
+<a href="api.html">API reference</a>
+</nav>
+<main>
+<article>
+<h1>Samples</h1><p class="lead">The sample program of the package.</p>
+<p>See the file <code>extensions/steamlib/test.ring</code>. Its name links to its source code in this documentation (below the table) and to the file on GitHub.</p>
+<div class="tablewrap"><table><thead><tr><th>Sample</th><th>Description</th><th>Code</th></tr></thead><tbody><tr><td><a href="#testring"><code>test.ring</code></a></td><td>Start the Steam API, unlock an achievement and shut the API down</td><td><a href="https://github.com/ringpackages/steamlib/blob/main/extensions/steamlib/test.ring">GitHub</a></td></tr></tbody></table></div>
+<h2 id="source-code">Source code<a class="anchor" href="#source-code">#</a></h2>
+<h3 id="testring">test.ring<a class="anchor" href="#testring">#</a></h3>
+<details class="src"><summary>extensions/steamlib/test.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>extensions/steamlib/test.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="k">load</span> <span class="s">"steamlib.ring"</span>
+
+? <span class="s">"start"</span>
+steam_init()
+
+? <span class="s">"unlock"</span>
+steam_unlockachievement(<span class="s">"POVC_GAME_1"</span>)
+
+? <span class="s">"end"</span>
+steam_shutdown()</code></pre></div></details>
+<div class="pager"><a href="getting-started.html"><small>Previous</small>Getting started</a><a class="next" href="api.html"><small>Next</small>API reference</a></div>
+<footer class="site">SteamLib - Steam for Ring, made with ringdoc.</footer>
+</article>
+<aside class="toc" id="toc"></aside>
+</main>
+</body>
+</html>

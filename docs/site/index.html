@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overview · SteamLib</title>
+<meta name="description" content="Unlock and clear Steam achievements from Ring programs.">
+<link rel="stylesheet" href="assets/style.css">
+<script>window.SITE_ROOT="";</script>
+<script src="assets/search-index.js"></script>
+<script src="assets/site.js"></script>
+</head>
+<body>
+<header class="topbar">
+	<button class="iconbtn" id="menu" aria-label="Menu">☰</button>
+	<a class="brand" href="index.html"><span class="logo">S</span>SteamLib<small>Steam achievements for Ring</small></a>
+	<span class="spacer"></span>
+	<div class="search">
+		<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="6"/><path d="M14 14l4 4"/></svg>
+		<input id="q" type="search" placeholder="Search the docs  ( / )" autocomplete="off">
+		<div class="results" id="results"></div>
+	</div>
+	<button class="iconbtn" id="theme" aria-label="Theme">☾</button>
+</header>
+<nav class="sidebar">
+<h4>Start</h4>
+<a href="index.html" class="cur">Overview</a>
+<a href="getting-started.html">Getting started</a>
+<a href="samples.html">Samples</a>
+<h4>Reference</h4>
+<a href="api.html">API reference</a>
+</nav>
+<main>
+<article>
+
+<h2 id="introduction">Introduction<a class="anchor" href="#introduction">#</a></h2>
+<p>SteamLib is a Ring extension for the Steamworks API (the Steam game platform). It lets a Ring game start the Steam API, unlock or clear an achievement and shut the API down.</p>
+<p>The package has a C++ extension (<code>extensions/steamlib/ring_steam.cpp</code>, built as <code>ring_steam.dll</code>) that uses <code>steam_api64.dll</code>, and a small Ring file that loads it.</p>
+<h2 id="features">Features<a class="anchor" href="#features">#</a></h2>
+<ul><li>Start and stop the Steam API: <code>steam_init()</code> and <code>steam_shutdown()</code></li><li>Unlock a Steam achievement by its name: <code>steam_unlockachievement()</code></li><li>Clear a Steam achievement: <code>steam_clearachievement()</code></li></ul>
+<h2 id="where-to-go-next">Where to go next<a class="anchor" href="#where-to-go-next">#</a></h2>
+<ul><li><a href="getting-started.html">Getting started</a>: install and the first program.</li><li><a href="samples.html">Samples</a>: the program of the package.</li><li><a href="api.html">API reference</a>: the four functions.</li></ul>
+<h2 id="license">License<a class="anchor" href="#license">#</a></h2>
+<p>MIT License.</p>
+<div class="pager"><span></span><a class="next" href="getting-started.html"><small>Next</small>Getting started</a></div>
+<footer class="site">SteamLib - Steam for Ring, made with ringdoc.</footer>
+</article>
+<aside class="toc" id="toc"></aside>
+</main>
+</body>
+</html>

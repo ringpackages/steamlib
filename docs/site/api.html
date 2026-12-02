@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API reference · SteamLib</title>
+<meta name="description" content="The functions of the extension.">
+<link rel="stylesheet" href="assets/style.css">
+<script>window.SITE_ROOT="";</script>
+<script src="assets/search-index.js"></script>
+<script src="assets/site.js"></script>
+</head>
+<body>
+<header class="topbar">
+	<button class="iconbtn" id="menu" aria-label="Menu">☰</button>
+	<a class="brand" href="index.html"><span class="logo">S</span>SteamLib<small>Steam achievements for Ring</small></a>
+	<span class="spacer"></span>
+	<div class="search">
+		<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="6"/><path d="M14 14l4 4"/></svg>
+		<input id="q" type="search" placeholder="Search the docs  ( / )" autocomplete="off">
+		<div class="results" id="results"></div>
+	</div>
+	<button class="iconbtn" id="theme" aria-label="Theme">☾</button>
+</header>
+<nav class="sidebar">
+<h4>Start</h4>
+<a href="index.html">Overview</a>
+<a href="getting-started.html">Getting started</a>
+<a href="samples.html">Samples</a>
+<h4>Reference</h4>
+<a href="api.html" class="cur">API reference</a>
+</nav>
+<main>
+<article>
+<h1>API reference</h1><p class="lead">The functions of the extension.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions">#</a></h2>
+<div class="tablewrap"><table><thead><tr><th>Function</th><th>Description</th></tr></thead><tbody><tr><td><code>steam_init()</code></td><td>Start the Steam API (calls <code>SteamAPI_Init()</code>): call it before the other functions</td></tr><tr><td><code>steam_shutdown()</code></td><td>Shut the Steam API down (calls <code>SteamAPI_Shutdown()</code>): call it when the program ends</td></tr><tr><td><code>steam_unlockachievement(cName)</code></td><td>Unlock the achievement with the API name <code>cName</code> and store the stats</td></tr><tr><td><code>steam_clearachievement(cName)</code></td><td>Clear the achievement with the API name <code>cName</code> and store the stats</td></tr></tbody></table></div>
+<p>The two achievement functions do nothing if the Steam stats interface is not available (for example, when the Steam API was not started).</p>
+<div class="pager"><a href="samples.html"><small>Previous</small>Samples</a><span></span></div>
+<footer class="site">SteamLib - Steam for Ring, made with ringdoc.</footer>
+</article>
+<aside class="toc" id="toc"></aside>
+</main>
+</body>
+</html>
